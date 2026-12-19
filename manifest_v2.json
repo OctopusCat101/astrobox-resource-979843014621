@@ -3,7 +3,7 @@
     "id": "979843014621",
     "restype": "watchface",
     "name": "滚动的天空",
-    "description": "## 滚动的天空 Rolling Sky\n\n经典 3D 跑酷游戏《滚动的天空》小米手环原生移植版\n\n- **五大经典关卡**，还原原版场景、赛道与障碍机关。\n- **双操控模式**，支持触屏滑动和陀螺仪体感操控。\n- **横竖屏自由切换**，支持自定义灵敏度和游戏速度。\n- **本地存档**，自动记录各关卡最佳成绩及个人设置。\n\n### 支持设备\n\n| 设备 | 支持固件 |\n|---|---|\n| 小米手环 9 | 3.1.35 |\n\n目前为早期版本只支持9之后会扩展版本和新增功能",
+    "description": "## 滚动的天空 Rolling Sky\n\n经典 3D 跑酷游戏《滚动的天空》小米手环原生移植版\n\n- **五大经典关卡**，还原原版场景、赛道与障碍机关。\n- **双操控模式**，支持触屏滑动和陀螺仪体感操控。\n- **横竖屏自由切换**，支持自定义灵敏度和游戏速度。\n- **本地存档**，自动记录各关卡最佳成绩及个人设置。\n\n### 支持设备\n\n| 设备 | 支持固件 |\n|---|---|\n| 小米手环 9 | 3.1.35 |\n\n目前为早期版本只支持9之后会扩展版本和新增功能\n禁止退款，禁止询问lowiq问题，自己看清支持的手环和固件版本",
     "preview": [
       "media/launcher-preview.png",
       "media/01-Valea-Portrait.png",
@@ -23,8 +23,13 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "0.10.0",
+      "version": "1.0.0",
       "file_name": "downloads/RollingSky-Band9-3.1.35.face",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "0.10.0",
+      "file_name": "downloads/RollingSky-Band9Pro-3.1.190.face",
       "versionCode": 2560
     }
   },
