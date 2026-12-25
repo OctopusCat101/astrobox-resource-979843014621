@@ -23,29 +23,29 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "2.0.0",
+      "version": "2.0.1",
       "file_name": "downloads/RollingSky-Band9-3.1.35.face",
-      "versionCode": 131072
+      "versionCode": 131073
     },
     "xmb9p": {
-      "version": "2.0.0",
+      "version": "2.0.1",
       "file_name": "downloads/RollingSky-Band9Pro-3.1.190.face",
-      "versionCode": 131072
+      "versionCode": 131073
     },
     "xmb10p": {
-      "version": "2.0.0",
+      "version": "2.0.1",
       "file_name": "downloads/RollingSky-Band10Pro-3.101.043.face",
-      "versionCode": 131072
+      "versionCode": 131073
     },
     "xmb10nfc": {
-      "version": "0.10.0",
+      "version": "0.10.1",
       "file_name": "downloads/RollingSky-Band10NFC-3.1.33.face",
-      "versionCode": 2560
+      "versionCode": 2561
     },
     "xmb10": {
-      "version": "0.10.0",
+      "version": "0.10.1",
       "file_name": "downloads/RollingSky-Band10NFC-3.1.33.face",
-      "versionCode": 2560
+      "versionCode": 2561
     }
   },
   "ext": {
