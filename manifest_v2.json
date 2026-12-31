@@ -23,58 +23,58 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "2.0.0",
+      "version": "0.10.0",
       "file_name": "downloads/RollingSky-Band9-3.1.35.face",
-      "versionCode": 131072,
-      "sha256": "d5bb1e24a8bb567de74a8c2ef90f2a472a0ee0b7213dfef0e4ca8f1fe651349c"
+      "versionCode": 2560,
+      "sha256": "f667d4a195858391d9e57ae3b83be5f9e62a2316d2bc909aca942f6a043860c0"
     },
     "xmb9p": {
-      "version": "2.0.0",
+      "version": "0.10.0",
       "file_name": "downloads/RollingSky-Band9Pro-3.1.190.face",
-      "versionCode": 131072,
-      "sha256": "7e0f1b9d2cb69acaaf5c9cd4043a5097e9c68fceaff61e340e89512f487f7829"
+      "versionCode": 2560,
+      "sha256": "e096c5d1653d17570bbaf19938d5da000c04c96f4bc14bf995fe60aff89eb442"
     },
     "xmb10p": {
-      "version": "2.0.0",
+      "version": "0.10.0",
       "file_name": "downloads/RollingSky-Band10Pro-3.101.043.face",
-      "versionCode": 131072,
-      "sha256": "e0bf40de712ce8e84f3f5aa2c5c36cd5d2e842bb7540989c52861fd15a379a64"
+      "versionCode": 2560,
+      "sha256": "53d089642129413c9a773075a0c8b71def16043fcbe80215b66dbfb5449fb778"
     },
     "xmb10nfc": {
-      "version": "2.0.0",
+      "version": "0.10.0",
       "file_name": "downloads/RollingSky-Band10NFC-3.1.33.face",
-      "versionCode": 131072,
-      "sha256": "452b98091fbae3364354848f15ac02c2af510bab9e4d40d252dc4439bfd8fef9"
+      "versionCode": 2560,
+      "sha256": "1d8a412514186a04edc18d5acec713d64a30d00eec9db24f59ac1dd2ef2fd77d"
     },
     "xmb10": {
-      "version": "2.0.0",
+      "version": "0.10.0",
       "file_name": "downloads/RollingSky-Band10NFC-3.1.33.face",
-      "versionCode": 131072,
-      "sha256": "452b98091fbae3364354848f15ac02c2af510bab9e4d40d252dc4439bfd8fef9"
+      "versionCode": 2560,
+      "sha256": "1d8a412514186a04edc18d5acec713d64a30d00eec9db24f59ac1dd2ef2fd77d"
     },
     "xmb11": {
-      "version": "2.0.0",
+      "version": "0.10.0",
       "file_name": "downloads/RollingSky-Band11-4.100.211.face",
-      "versionCode": 131072,
-      "sha256": "da58fa76ce11b7afbbbe9a1a669140ef2baf717f8740074c67495e7b849729ce"
+      "versionCode": 2560,
+      "sha256": "bfc8406266779982dd7bf9ca96acc50874bfd1c410247f2a0912d0d9b8326c96"
     },
     "xmb11nfc": {
-      "version": "2.0.0",
+      "version": "0.10.0",
       "file_name": "downloads/RollingSky-Band11-4.100.211.face",
-      "versionCode": 131072,
-      "sha256": "da58fa76ce11b7afbbbe9a1a669140ef2baf717f8740074c67495e7b849729ce"
+      "versionCode": 2560,
+      "sha256": "bfc8406266779982dd7bf9ca96acc50874bfd1c410247f2a0912d0d9b8326c96"
     }
   },
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
-      "xmb9": "d5bb1e24a8bb567de74a8c2ef90f2a472a0ee0b7213dfef0e4ca8f1fe651349c",
-      "xmb9p": "7e0f1b9d2cb69acaaf5c9cd4043a5097e9c68fceaff61e340e89512f487f7829",
-      "xmb10p": "e0bf40de712ce8e84f3f5aa2c5c36cd5d2e842bb7540989c52861fd15a379a64",
-      "xmb10nfc": "452b98091fbae3364354848f15ac02c2af510bab9e4d40d252dc4439bfd8fef9",
-      "xmb10": "452b98091fbae3364354848f15ac02c2af510bab9e4d40d252dc4439bfd8fef9",
-      "xmb11": "da58fa76ce11b7afbbbe9a1a669140ef2baf717f8740074c67495e7b849729ce",
-      "xmb11nfc": "da58fa76ce11b7afbbbe9a1a669140ef2baf717f8740074c67495e7b849729ce"
+      "xmb9": "f667d4a195858391d9e57ae3b83be5f9e62a2316d2bc909aca942f6a043860c0",
+      "xmb9p": "e096c5d1653d17570bbaf19938d5da000c04c96f4bc14bf995fe60aff89eb442",
+      "xmb10p": "53d089642129413c9a773075a0c8b71def16043fcbe80215b66dbfb5449fb778",
+      "xmb10nfc": "1d8a412514186a04edc18d5acec713d64a30d00eec9db24f59ac1dd2ef2fd77d",
+      "xmb10": "1d8a412514186a04edc18d5acec713d64a30d00eec9db24f59ac1dd2ef2fd77d",
+      "xmb11": "bfc8406266779982dd7bf9ca96acc50874bfd1c410247f2a0912d0d9b8326c96",
+      "xmb11nfc": "bfc8406266779982dd7bf9ca96acc50874bfd1c410247f2a0912d0d9b8326c96"
     }
   }
 }
