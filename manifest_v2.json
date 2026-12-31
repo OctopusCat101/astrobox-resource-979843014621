@@ -3,7 +3,7 @@
     "id": "979843014621",
     "restype": "watchface",
     "name": "滚动的天空",
-    "description": "## 滚动的天空 Rolling Sky\n\n经典 3D 跑酷游戏《滚动的天空》小米手环原生移植版。\n\n- **五大经典关卡**，还原原版场景、赛道与障碍机关。\n- **双操控模式**，支持触屏滑动和陀螺仪体感操控。\n- **横竖屏自由切换**，支持自定义灵敏度和游戏速度。\n- **本地存档**，自动记录各关卡最佳成绩及个人设置。\n\n### 支持设备\n\n| 设备 | 支持固件 |\n|---|---|\n| 小米手环 9 | 3.1.35 |\n| 小米手环 9 Pro | 3.1.190 |\n| 小米手环 10 NFC | 3.1.33 |\n| 小米手环 10 Pro | 3.101.043 |\n| 小米手环 11 | 4.100.211 |\n\n目前为早期版本，后续将持续扩展设备支持、优化游戏性能并新增更多功能。\n\n**⚠️ 购买必读：原生游戏请务必自行核对手环型号及固件版本，未列出的型号与固件暂无法使用。因个人未看清兼容性导致无法使用，不接受退款。禁止询问lowiq问题浪费dev时间。在爱发电正常购买后，AstroBox 绑定购买所用的爱发电账号，资源会正常自动激活。没有自动激活就等我有空补发。**",
+    "description": "## 滚动的天空 Rolling Sky\n\n经典 3D 跑酷游戏《滚动的天空》小米手环原生移植版。\n\n- **五大经典关卡**，还原原版场景、赛道与障碍机关。\n- **双操控模式**，支持触屏滑动和陀螺仪体感操控。\n- **横竖屏自由切换**，支持自定义灵敏度和游戏速度。\n- **本地存档**，自动记录各关卡最佳成绩及个人设置。\n\n### 支持设备\n\n| 设备 | 支持固件 |\n|---|---|\n| 小米手环 9 | 3.1.35 |\n| 小米手环 9 Pro | 3.1.190 |\n| 小米手环 10 NFC | 3.1.33 |\n| 小米手环 10 Pro | 3.101.043 |\n| 小米手环 11 | 4.100.211 |\n\n目前为早期版本，后续将持续扩展设备支持、优化游戏性能并新增更多功能。\n\n**⚠️ 购买必读：原生游戏请务必自行核对手环型号及固件版本，未列出的型号与固件暂无法使用。因个人未看清兼容性导致无法使用，不接受退款。禁止询问lowiq问题浪费dev时间。在爱发电正常购买后，AstroBox 绑定购买所用的爱发电账号，资源会正常自动激活。没有自动激活就等我有空补发。由于使用了最新的V2加密，所以需要将你的astrobox客户端更新到最新版本。**",
     "preview": [
       "media/launcher-preview.png",
       "media/01-Valea-Portrait.png",
@@ -23,42 +23,58 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "1.0.0",
+      "version": "2.0.0",
       "file_name": "downloads/RollingSky-Band9-3.1.35.face",
-      "versionCode": 65536
+      "versionCode": 131072,
+      "sha256": "d5bb1e24a8bb567de74a8c2ef90f2a472a0ee0b7213dfef0e4ca8f1fe651349c"
     },
     "xmb9p": {
-      "version": "1.0.0",
+      "version": "2.0.0",
       "file_name": "downloads/RollingSky-Band9Pro-3.1.190.face",
-      "versionCode": 65536
+      "versionCode": 131072,
+      "sha256": "7e0f1b9d2cb69acaaf5c9cd4043a5097e9c68fceaff61e340e89512f487f7829"
     },
     "xmb10p": {
-      "version": "1.0.0",
+      "version": "2.0.0",
       "file_name": "downloads/RollingSky-Band10Pro-3.101.043.face",
-      "versionCode": 65536
+      "versionCode": 131072,
+      "sha256": "e0bf40de712ce8e84f3f5aa2c5c36cd5d2e842bb7540989c52861fd15a379a64"
     },
     "xmb10nfc": {
-      "version": "1.0.0",
+      "version": "2.0.0",
       "file_name": "downloads/RollingSky-Band10NFC-3.1.33.face",
-      "versionCode": 65536
+      "versionCode": 131072,
+      "sha256": "452b98091fbae3364354848f15ac02c2af510bab9e4d40d252dc4439bfd8fef9"
     },
     "xmb10": {
-      "version": "1.0.0",
+      "version": "2.0.0",
       "file_name": "downloads/RollingSky-Band10NFC-3.1.33.face",
-      "versionCode": 65536
+      "versionCode": 131072,
+      "sha256": "452b98091fbae3364354848f15ac02c2af510bab9e4d40d252dc4439bfd8fef9"
     },
     "xmb11": {
-      "version": "1.0.0",
+      "version": "2.0.0",
       "file_name": "downloads/RollingSky-Band11-4.100.211.face",
-      "versionCode": 65536
+      "versionCode": 131072,
+      "sha256": "da58fa76ce11b7afbbbe9a1a669140ef2baf717f8740074c67495e7b849729ce"
     },
     "xmb11nfc": {
-      "version": "1.0.0",
+      "version": "2.0.0",
       "file_name": "downloads/RollingSky-Band11-4.100.211.face",
-      "versionCode": 65536
+      "versionCode": 131072,
+      "sha256": "da58fa76ce11b7afbbbe9a1a669140ef2baf717f8740074c67495e7b849729ce"
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "resourceCryptoV2": {
+      "xmb9": "d5bb1e24a8bb567de74a8c2ef90f2a472a0ee0b7213dfef0e4ca8f1fe651349c",
+      "xmb9p": "7e0f1b9d2cb69acaaf5c9cd4043a5097e9c68fceaff61e340e89512f487f7829",
+      "xmb10p": "e0bf40de712ce8e84f3f5aa2c5c36cd5d2e842bb7540989c52861fd15a379a64",
+      "xmb10nfc": "452b98091fbae3364354848f15ac02c2af510bab9e4d40d252dc4439bfd8fef9",
+      "xmb10": "452b98091fbae3364354848f15ac02c2af510bab9e4d40d252dc4439bfd8fef9",
+      "xmb11": "da58fa76ce11b7afbbbe9a1a669140ef2baf717f8740074c67495e7b849729ce",
+      "xmb11nfc": "da58fa76ce11b7afbbbe9a1a669140ef2baf717f8740074c67495e7b849729ce"
+    }
   }
 }
